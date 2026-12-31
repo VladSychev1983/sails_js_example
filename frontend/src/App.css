@@ -1,0 +1,47 @@
+.container {
+  max-width: 480px;
+  margin: 48px auto;
+  padding: 0 16px;
+  font-family: system-ui, sans-serif;
+}
+
+.word-form {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.word-form input {
+  flex: 1;
+  padding: 8px 12px;
+  font-size: 16px;
+}
+
+.word-form button,
+.delete-btn {
+  padding: 8px 14px;
+  cursor: pointer;
+}
+
+.word-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.word-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 12px;
+  border: 1px solid #d4d4d8;
+  border-radius: 6px;
+}
+
+.error {
+  color: #dc2626;
+  margin-bottom: 12px;
+}

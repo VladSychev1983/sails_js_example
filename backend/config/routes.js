@@ -9,6 +9,7 @@
  */
 
 module.exports.routes = {
-
-
+  'GET /api/words': 'WordController.list',
+  'POST /api/words': 'WordController.create',
+  'DELETE /api/words/:id': 'WordController.remove',
 };
